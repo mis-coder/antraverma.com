@@ -1,49 +1,50 @@
-"use client";
-
 import { metaData, socialLinks } from "app/lib/config";
+import type { IconType } from "react-icons";
 import { FaLinkedinIn } from "react-icons/fa6";
 import { TbMailFilled } from "react-icons/tb";
 
 const YEAR = new Date().getFullYear();
 
-function SocialLink({ href, icon: Icon }) {
+type SocialLinkProps = {
+  href: string;
+  icon: IconType;
+  label: string;
+};
+
+function SocialLink({ href, icon: Icon, label }: SocialLinkProps) {
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer">
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={label}
+      className="text-ink transition-opacity hover:opacity-70"
+    >
       <Icon />
     </a>
   );
 }
 
-function SocialLinks() {
-  return (
-    <div className="flex text-lg gap-3.5 float-right transition-opacity duration-300 hover:opacity-90">
-      <SocialLink href={socialLinks.linkedin} icon={FaLinkedinIn} />
-      <SocialLink href={socialLinks.email} icon={TbMailFilled} />
-    </div>
-  );
-}
-
 export default function Footer() {
   return (
-    <small className="block lg:mt-24 mt-16 text-[#1C1C1C] dark:text-[#D4D4D4]">
-      <time>© {YEAR}</time>{" "}
-      <a
-        className="no-underline"
-        href={socialLinks.twitter}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        {metaData.title}
-      </a>
-      <style jsx>{`
-        @media screen and (max-width: 480px) {
-          article {
-            padding-top: 2rem;
-            padding-bottom: 4rem;
-          }
-        }
-      `}</style>
-      <SocialLinks />
-    </small>
+    <footer className="w-full">
+      <div className="mx-auto flex w-full max-w-[680px] items-center justify-between px-4 pb-12 pt-16 text-sm text-muted">
+        <small>
+          <time>&copy; {YEAR}</time> {metaData.title}
+        </small>
+        <div className="flex gap-3.5 text-lg">
+          <SocialLink
+            href={socialLinks.linkedin}
+            icon={FaLinkedinIn}
+            label="LinkedIn"
+          />
+          <SocialLink
+            href={socialLinks.email}
+            icon={TbMailFilled}
+            label="Email"
+          />
+        </div>
+      </div>
+    </footer>
   );
 }

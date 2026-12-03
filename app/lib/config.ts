@@ -1,9 +1,10 @@
 export const metaData = {
-  baseUrl: "https://www.antraverma.com/",
+  baseUrl: "https://www.antraverma.com",
   title: "Antra Verma",
   name: "Antra",
-  ogImage: "/",
-  description: "Personal website of Antra Verma",
+  ogImage: "/og",
+  description:
+    "I build AI systems that make small teams faster. Maker of the AI OS Starter Kit.",
 };
 
 export const socialLinks = {
@@ -12,3 +13,5 @@ export const socialLinks = {
   linkedin: "https://www.linkedin.com/in/antra-verma",
   email: "mailto:contact.antraverma@gmail.com",
 };
+
+export const KIT_PATH = "/productivity-os";
