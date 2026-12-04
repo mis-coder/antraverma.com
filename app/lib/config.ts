@@ -14,4 +14,4 @@ export const socialLinks = {
   email: "mailto:contact.antraverma@gmail.com",
 };
 
-export const KIT_PATH = "/productivity-os";
+export const KIT_PATH = "/get-my-ai-os";

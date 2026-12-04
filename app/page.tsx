@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { socialLinks, KIT_PATH } from "./lib/config";
+import { KIT_PATH } from "./lib/config";
 import { Card } from "app/components/ui/card";
 import { Eyebrow } from "app/components/ui/eyebrow";
 import { Button } from "app/components/ui/button";
@@ -9,7 +9,7 @@ const link = "underline decoration-2 underline-offset-2 hover:bg-amber";
 export default function Page() {
   return (
     <section className="mx-auto max-w-[680px] px-4 py-10">
-      <a href={socialLinks.twitter} target="_blank">
+      <div>
         <Image
           src="/profile.png"
           alt="Profile photo"
@@ -18,7 +18,7 @@ export default function Page() {
           height={160}
           priority
         />
-      </a>
+      </div>
       <h1 className="font-display text-[32px] font-bold leading-tight mb-6">
         Hey it&apos;s Antra👋
       </h1>

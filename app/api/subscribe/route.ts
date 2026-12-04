@@ -15,7 +15,7 @@ async function forwardToN8n(email: string): Promise<void> {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       email,
-      source: "productivity-os",
+      source: "get-my-ai-os",
       subscribedAt: new Date().toISOString(),
     }),
     signal: AbortSignal.timeout(8000),

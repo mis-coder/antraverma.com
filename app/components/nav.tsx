@@ -9,7 +9,7 @@ export function Navbar() {
           {metaData.title}
         </Link>
         <Link
-          href="/productivity-os"
+          href="/get-my-ai-os"
           className="font-display text-sm font-semibold text-ink underline decoration-coral decoration-2 underline-offset-4 hover:decoration-ink"
         >
           AI OS
